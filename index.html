@@ -1,10 +1,73 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My Website</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Georgios Kouseris</title>
+  <meta name="description" content="Georgios Kouseris, Electrical and Computer Engineering student at the National Technical University of Athens.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, I’m Your Name</h1>
-  <p>This is my personal website.</p>
+  <main class="page">
+    <header class="bio">
+      <div class="bio-text">
+        <h1 class="name">Georgios Kouseris</h1>
+        <p>I am a final-year student in Electrical and Computer Engineering at the
+          <a href="https://www.ntua.gr">National Technical University of Athens</a> (NTUA).
+          I am currently working on my thesis at <a href="https://www.ails.ece.ntua.gr/">AILS</a>, studying how large language models can build and use explicit world models to interact with their environments.
+          I am broadly interested in machine learning and robotics, particularly how intelligent systems learn and adapt through interaction.
+          I also enjoy offshore sailing.</p>
+        <nav class="bio-links" aria-label="Profile links">
+          <a href="mailto:g.kouseris22@gmail.com">Email</a>
+          <span aria-hidden="true"> / </span><a href="files/cv.pdf">CV</a>
+          <span aria-hidden="true"> / </span><a href="https://github.com/georginio3000">GitHub</a>
+          <span aria-hidden="true"> / </span><a href="#projects">Projects</a>
+        </nav>
+      </div>
+      <div class="bio-photo">
+        <img src="images/sailing-portrait.jpeg" alt="Georgios Kouseris aboard a sailboat" width="3024" height="4032">
+      </div>
+    </header>
+
+    <section id="projects">
+      <div class="section-header"><h2>Projects</h2><p>A selection of my work in robotics, learning, and computing.</p></div>
+      <ul class="projects">
+        <li class="paper" data-project="rl">
+          <div class="paper-media"><a href="images/rl.png" aria-label="View full image: Simulated robot performing a precision nut insertion task"><img src="images/rl.png" alt="Simulated robot performing a precision nut insertion task" width="160" height="160" loading="lazy"></a></div>
+          <div class="paper-info"><span class="title">Residual Reinforcement Learning on a Frozen Pretrained Policy for Precision Tasks</span>
+          <span class="project-date">Spring 2026</span>
+          <span class="desc">A lightweight residual RL controller improves a frozen Diffusion Policy's success from 32.5% to 70.5% on a simulated precision insertion task.</span>
+          <span class="item-links"><a href="files/residual-rl-paper.pdf">report</a> <a href="files/residual-rl-slides.pdf">slides</a></span></div>
+        </li>
+        <li class="paper" data-project="visual-reasoning">
+          <div class="paper-media"><a href="files/visual-reasoning-poster.pdf" aria-label="View visual reasoning poster"><img src="images/visual-reasoning-poster.png" alt="Poster surveying visual reasoning benchmarks and approaches to ARC-AGI" width="160" height="113" loading="lazy"></a></div>
+          <div class="paper-info">
+            <span class="title">Vision-Language Models for Visual Puzzles and Abstract Reasoning</span>
+            <span class="project-date">Winter 2025</span>
+            <span class="desc">A survey poster covering visual reasoning benchmarks, including ARC-AGI, and the methods used to tackle them.</span>
+            <span class="item-links"><a href="files/visual-reasoning-poster.pdf">poster</a></span>
+          </div>
+        </li>
+        <li class="paper" data-project="cluster">
+          <div class="paper-media"><a href="images/cluster.png" aria-label="View full image: Raspberry Pi compute cluster with network cabling"><img src="images/cluster.png" alt="Raspberry Pi compute cluster with network cabling" width="160" height="160" loading="lazy"></a></div>
+          <div class="paper-info"><span class="title">Raspberry Pi HPC Cluster</span>
+          <span class="project-date">Winter 2024 – Spring 2025</span>
+          <span class="desc">We designed and deployed an 18-node Raspberry Pi HPC cluster as a small team at NTUA, with support from <a href="https://www.cslab.ece.ntua.gr/">CSLab</a>.</span>
+          <span class="item-links"><a href="https://github.com/JohnnyPol/Pi_Cluster-ECE_NTUA_2024-2025">code</a></span></div>
+        </li>
+        <li class="paper" data-project="driving">
+          <div class="paper-media"><a href="images/driving.png" aria-label="View full image: BFMC autonomous vehicle electronics during assembly"><img src="images/driving.png" alt="BFMC autonomous vehicle electronics during assembly" width="160" height="160" loading="lazy"></a></div>
+          <div class="paper-info"><span class="title">Bosch Future Mobility Challenge</span>
+          <span class="project-date">Winter 2022 – Spring 2024 · 2 participations</span>
+          <span class="desc">We developed a 1:10-scale autonomous vehicle for the Bosch Future Mobility Challenge, working on its embedded systems and driving software.</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="site-footer">
+      <p>Website adapted from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron’s template</a>.</p>
+    </footer>
+  </main>
 </body>
 </html>
