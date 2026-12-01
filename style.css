@@ -192,8 +192,12 @@ h2 { margin: 0; font-size: 22px; font-weight: 400; }
  .paper-media { padding: 8px; }
 }
 
-/* Preserve the complete project photos, including the BFMC watermark. */
 .paper-media img { object-fit: contain; height: auto; max-height: 200px; }
 .paper-media a { display: block; }
+[data-project="cluster"] .paper-media img {
+  aspect-ratio: 9 / 10;
+  object-fit: cover;
+  object-position: center bottom;
+}
 
 .project-date { color: #555; font-size: 14px; margin: 4px 0 8px; font-variant-numeric: tabular-nums; }
